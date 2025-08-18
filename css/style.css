@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    font-family: cursive;
+}
+
+.container {
+    max-width: 1320px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.to-do-list {
+    background: dodgerblue;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.to-do-list__title {
+    color: dodgerblue;
+    font-size: 40px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    background: #fff;
+    padding: 0 20px;
+}
+
+.to-do-list .container {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background: #fff;
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.box__inp {
+    border: 2px solid dodgerblue;
+    padding: 8px;
+    outline: none;
+}
+
+.box__btn {
+    padding: 7px 18px;
+    background: dodgerblue;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 18px;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.box__btn:hover {
+    background: rgb(76, 115, 154);
+}
+
+.box__list {
+    margin: 20px 0;
+}
+
+.item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(141, 163, 186);
+    padding: 10px 12px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.list__btn {
+    background: blue;
+    padding: 6px 9px;
+    border: none;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: .5s;
+}
+
+.list__btn:hover {
+    background: red;
+}
