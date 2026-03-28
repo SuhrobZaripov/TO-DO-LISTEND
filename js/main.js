@@ -1,50 +1,49 @@
-let boxInp = document.querySelector('.box__inp');
+
 let boxBtn = document.querySelector('.box__btn');
+let boxInp = document.querySelector('.box__inp');
 let list = document.querySelector('.box__list');
 
-
 function add() {
+    const li = document.createElement('li');
+    li.classList.add('item');
 
-    let listItem = document.createElement('li');
-    listItem.classList.add('item');
+    const btn = document.createElement('button');
+    btn.classList.add('list__btn', 'remove');
 
-    let listBtn = document.createElement('button');
-    listBtn.classList.add('list__btn', 'remove');
+    list.append(li);
+    li.append(boxInp.value);
+    boxInp.value = '';
+    btn.textContent = 'x'
+    li.append(btn);
 
-    listItem.append(boxInp.value);
-    boxInp.value = ''
-    listBtn.innerHTML = 'x';
-    listItem.append(listBtn);
-    list.append(listItem);
+    // console.log(btn);
+    // console.log(li);
 
-    let removeBtn = document.querySelectorAll('.remove');
+    let removes = document.querySelectorAll('.remove');
 
-    removeBtn.forEach(removeBtns => {
-        removeBtns.addEventListener('click', function () {
-            this.parentElement.remove()
+    removes.forEach(remove => {
+        remove.addEventListener('click', function() {
+            // console.log(this.parentElement);
+            this.parentElement.remove();
         })
-    })
-
+    });
 }
 
-
-boxBtn.addEventListener('click', function () {
-
-    if(boxInp.value !== '') {
+boxBtn.addEventListener('click', function() {
+    if(boxInp.value != '') {
         add()
     }
-})
+});
 
-
-
-
-document.addEventListener('keydown', function (e) {
-    if(boxInp.value !== '') {
-        if(e.keyCode == 13) {
-            add()
-        }
+document.addEventListener('keydown', function(e) {
+    // console.log(e);
+    if(e.keyCode == 13 && boxInp.value != '') {
+        add()   
     }
 })
+
+
+
 
 
 
